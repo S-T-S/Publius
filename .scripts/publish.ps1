@@ -1,5 +1,8 @@
 ﻿git commit -m '📜 Initial commit: manifesto begins'
 
+git push --set-upstream manifesto manifesto
+
+ 
 Set-Prompt -WithPoshGit
 git status
 git fetch
