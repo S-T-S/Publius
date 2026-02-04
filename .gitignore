@@ -1,0 +1,46 @@
+﻿# --- OS Metadata ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs & Temp ---
+*.log
+tmp/
+temp/
+
+# --- Documentation Build Artifacts ---
+# (Common for tools like MkDocs, Jekyll, or Hugo)
+_site/
+public/
+.sass-cache/
+.jekyll-cache/
+site/
+
+# --- Backup / Sync files ---
+*.bak
+*.tmp
+*.sync
+
+
+# Editor specifics
+.vscode/
+.obsidian/
+.log
+
+# Mermaid/Markdown Exported assets
+# (Useful if you use tools that export .mmd to .png or .pdf)
+*.pdf
+*.png
+*.svg
+!assets/  # Ignore exports unless they are in the assets folder
+
+
+# History plugin
+**/.history/
