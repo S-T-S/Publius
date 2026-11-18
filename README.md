@@ -1,6 +1,6 @@
 # Publius: Documents of the People
 
-# # Publius 🏛️
+## Publius 🏛️
 
 **Documents of the People**
 
